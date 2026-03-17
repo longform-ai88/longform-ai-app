@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw
 from io import BytesIO
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.utils import ImageReader
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+client = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
 stripe.api_key = st.secrets["STRIPE_SECRET_KEY"]
 @st.cache_data
 def generate_ai_text(prompt):
